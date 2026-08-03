@@ -61,7 +61,7 @@ Execute DBA-level tasks asynchronously.
 
 This project has been tested with **Delphi 13.0 and newer versions** and has a strict dependency on the **DEXT framework**.
 
-1. **Install DEXT**: You must install the DEXT framework first. It is highly recommended to do this using [TMS Smart Setup](https://github.com/tmssoftware/smartsetup/).
+1. **Install DEXT**: You must install the [DEXT framework](https://github.com/cesarliws/dext) first. It is highly recommended to do this using [TMS Smart Setup](https://github.com/tmssoftware/smartsetup/).
 2. **Get the Source**: Clone this repository or download the source code files.
 3. **Build**: Open the project in RAD Studio / Delphi and build the executable.
 
